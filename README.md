@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I am Ashish Kumhar 
 
-<!--
-**ashish-kumhar/ashish-kumhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer, currently learning DevOps.
 
-Here are some ideas to get you started:
+##  Projects
+- [SpeakEase-AI](https://github.com/ashish-kumhar/SpeakEase-AI): A JavaScript project  that I have built. 
+- [complaint-system](https://github.com/ashish-kumhar/complaint-system): A complaint system project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+JavaScript • HTML • Git • Linux
+
+## Currently Learning
+Docker • GitHub Actions (CI/CD)
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/ashish-kumhar-a97976401/)
+• [Email](mailto:ashishkumhar30552005@gmail.com)
